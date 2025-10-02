@@ -1,0 +1,50 @@
+travel.json
+{
+  "tripName": "Euro Sprint: Paris & Barcelona",
+  "traveler": {
+    "name": "Amadou Sy",
+    "contact": {
+      "email": "amadousy@gmail.com",
+      "phone": "+1-202-555-0142"
+    }
+  },
+  "destinations": [
+    {
+      "location": "Paris",
+      "arrivalDate": "2025-11-12",
+      "departureDate": "2025-11-16",
+      "activities": [
+        {
+          "title": "Louvre Museum",
+          "time": "10:00 AM"
+        },
+        {
+          "title": "Seine River Cruise",
+          "time": "7:30 PM"
+        },
+        {
+          "title": "Eiffel Tower Summit",
+          "time": "3:00 PM"
+        }
+      ]
+    },
+    {
+      "location": "Barcelona",
+      "arrivalDate": "2025-11-16",
+      "departureDate": "2025-11-20",
+      "activities": [
+        {
+          "title": "Sagrada Família Tour",
+          "time": "11:00 AM"
+        },
+        {
+          "title": "Tapas Crawl in El Born",
+          "time": "8:00 PM"
+        },
+        {
+          "title": "Park Güell Sunrise",
+          "time": "6:45 AM"
+        }
+      ]
+    }
+  ]
