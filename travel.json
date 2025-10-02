@@ -1,4 +1,3 @@
-travel.json
 {
   "tripName": "Euro Sprint: Paris & Barcelona",
   "traveler": {
@@ -46,5 +45,25 @@ travel.json
           "time": "6:45 AM"
         }
       ]
+    },
+    {
+      "location": "Istanbul",
+      "arrivalDate": "2025-11-16",
+      "departureDate": "2025-11-20",
+      "activities": [
+        {
+          "title": "Hagia Sophia Visit",
+          "time": "10:00 AM"
+        },
+        {
+          "title": "Bosphorus Cruise",
+          "time": "2:00 PM"
+        },
+        {
+          "title": "Grand Bazaar Shopping",
+          "time": "5:00 PM"
+        }
+      ]
     }
   ]
+}
